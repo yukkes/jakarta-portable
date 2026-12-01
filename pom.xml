@@ -46,7 +46,7 @@
         <postgresql.version>42.7.14</postgresql.version>
         <openliberty.version>26.0.0.10</openliberty.version>
         <wildfly.version>42.0.0.Final</wildfly.version>
-        <payara.version>7.2026.10</payara.version>
+        <payara.version>7.2026.11</payara.version>
 
         <!-- jackson-annotations has no patch level since 2.20; databind keeps one. -->
         <jackson-annotations.version>2.22</jackson-annotations.version>
