@@ -39,7 +39,7 @@
         <soteria.version>3.0.4</soteria.version>
 
         <quarkus.platform.version>3.40.1.1</quarkus.platform.version>
-        <jberet.version>2.11.0</jberet.version>
+        <jberet.version>3.0.0</jberet.version>
 
         <!-- What the runtime images are assembled from (runtimes/*/pom.xml). The base images of
              Payara Server and GlassFish are named in their Dockerfiles. -->
