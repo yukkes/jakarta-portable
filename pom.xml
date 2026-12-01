@@ -60,7 +60,7 @@
         <maven.war.plugin.version>3.5.1</maven.war.plugin.version>
         <maven.enforcer.plugin.version>3.7.0</maven.enforcer.plugin.version>
         <openapi-generator.plugin.version>7.26.0</openapi-generator.plugin.version>
-        <jandex.plugin.version>3.6.0</jandex.plugin.version>
+        <jandex.plugin.version>3.6.1</jandex.plugin.version>
         <build-helper.plugin.version>3.6.2</build-helper.plugin.version>
         <maven.resources.plugin.version>3.5.0</maven.resources.plugin.version>
         <maven.dependency.plugin.version>3.11.0</maven.dependency.plugin.version>
