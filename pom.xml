@@ -43,7 +43,7 @@
 
         <!-- What the runtime images are assembled from (runtimes/*/pom.xml). The base images of
              Payara Server and GlassFish are named in their Dockerfiles. -->
-        <postgresql.version>42.7.14</postgresql.version>
+        <postgresql.version>42.7.15</postgresql.version>
         <openliberty.version>26.0.0.10</openliberty.version>
         <wildfly.version>42.0.0.Final</wildfly.version>
         <payara.version>7.2026.10</payara.version>
